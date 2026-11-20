@@ -23,13 +23,19 @@ while running:
         if event.type == QUIT:
             pygame.quit()
             sys.exit()
+        # TODO move with the mouse, in events section
+        
+        
 
     # fill the background with white (erase previous frame)
     screen.fill((255, 255, 255))
     
     
-    # TODO move, draw
-
+    # TODO moving when mouse click
+    
+    
+    
+    # TODO draw
 
 
 
