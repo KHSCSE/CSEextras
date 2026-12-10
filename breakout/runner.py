@@ -9,7 +9,7 @@ screen.fill((255, 255, 255))
 
 
 # initialize the ball, the blocks (list), and the player
-
+ball = Ball()
 
 
 
@@ -24,11 +24,12 @@ while running:
         if event.type == pygame.MOUSEMOTION:
             mx, my = event.pos
 
-
+    ball.move()
+    
 
     # draw
     screen.fill((255, 255, 255))
-
+    ball.draw(screen)
     
     pygame.display.flip()
 
