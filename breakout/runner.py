@@ -8,10 +8,10 @@ screen = pygame.display.set_mode([w, h])
 screen.fill((255, 255, 255))
 
 
-# initialize the ball, the blocks (list), and the player
+# initialize the ball
 ball = Ball()
 
-
+# TODO initialize player, blocks
 
 
 # stay on screen
