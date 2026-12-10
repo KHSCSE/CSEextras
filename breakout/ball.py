@@ -12,7 +12,7 @@ class Ball:
     
     def draw(self, screen):
         pygame.draw.circle(screen, self.col, (self.x, self.y), self.size)
-        # optional, outline with black
+        # outline with black
         pygame.draw.circle(screen, (0,0,0), (self.x, self.y), self.size, width=3)
     
     def move(self):
