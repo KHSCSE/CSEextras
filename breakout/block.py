@@ -5,7 +5,7 @@ class Block:
         w, h = pygame.display.get_surface().get_size()
         # size & color = random
         # x = random
-        # y = top part of screen
+        # y = random in top part of screen
 
         
     
