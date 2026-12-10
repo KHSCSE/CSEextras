@@ -29,4 +29,7 @@ class Ball:
         self.x = self.x + self.xvel
         self.y = self.y + self.yvel
     
-    
+
+    # TODO
+    def collides_with(self, block):
+        pass

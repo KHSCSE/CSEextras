@@ -25,9 +25,12 @@ while running:
             mx, my = event.pos
 
     ball.move()
-    
 
-    # draw
+
+
+
+
+    # draw TODO draw player, blocks
     screen.fill((255, 255, 255))
     ball.draw(screen)
     
