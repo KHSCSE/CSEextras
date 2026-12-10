@@ -23,7 +23,7 @@ while running:
             running = False
         if event.type == pygame.MOUSEMOTION:
             mx, my = event.pos
-            # TODO move player
+            # TODO move player (limit vertical movement!)
 
     ball.move()
 

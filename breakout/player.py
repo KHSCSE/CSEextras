@@ -3,9 +3,11 @@ import pygame
 class Player:
     def __init__(self):
         w, h = pygame.display.get_surface().get_size()
-        # x, y, size
+        # size (we'll use 100)
+        # x = center of screen
+        # y = about 80% down 
         
         
     def draw(self, screen):
-        # screen, color, (x, y, width, height)
+        # rectangle: screen, color, (x, y, width, height)
         pass

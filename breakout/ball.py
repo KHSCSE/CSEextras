@@ -31,5 +31,6 @@ class Ball:
     
 
     # TODO
-    def collides_with(self, block):
+    def check_collides_with(self, block):
+        # check the 'hitbox' area
         pass
