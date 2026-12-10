@@ -23,10 +23,15 @@ while running:
             running = False
         if event.type == pygame.MOUSEMOTION:
             mx, my = event.pos
+            # TODO move player
 
     ball.move()
 
 
+    # TODO check collision, ball with block
+
+
+    # TODO check collision, ball with player
 
 
 
